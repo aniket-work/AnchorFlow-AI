@@ -1,0 +1,20 @@
+# Python ignores
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+build/
+dist/
+*.egg-info/
+
+# Output directories
+output/
+
+# IDE files
+.vscode/
+.idea/
+.DS_Store
